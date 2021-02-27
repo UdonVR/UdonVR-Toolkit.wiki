@@ -1,4 +1,3 @@
-# Player Teleports
 Player Teleports is an optional plugin tool for our other tools to use. This holds a list of transforms that other tools (Like [EasyDoors](https://github.com/VrcUdon/UdonVR-Toolkit/wiki/Easy-Doors)) can hook into and can make it easier to keep track and edit all of your world's teleport positions, all from 1 location. You can choose not to use Player Teleports and our other tools will ignore it's functionality.
 
 ## Adding the script to your world
