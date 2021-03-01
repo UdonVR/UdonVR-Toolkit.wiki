@@ -14,9 +14,9 @@ Everything on the script has tooltips so if you ever forget what something does,
 `Usernames` - list of Usernames that the script checks. These need to be exactly how they are In-Game. They are Case Sensitive.
 
 ### Password Only Settings
-`Code`
+`Code` - This is the password used for the lock.
 
-`Passcode Field`
+`Passcode Field` - This is the InputField used for the lock.
 
 ### Lock Targets
 - `Default Off` - This is what get's toggled when the lock is used. Default Off should be used for objects that are off when you upload the world. These will turn ON the first time the lock is used.
