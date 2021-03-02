@@ -31,8 +31,6 @@ Easy locks is meant to be a user friendly script that allows you to toggle objec
 
 ## Lock Bypass
 
-[planned for future free update]
-
 Lock bypass's purpose is for Private Room setups. If you need to be able to unlock a room from the outside when the lock is placed inside the room. This lock by default is only seen by the Room Master, but can be expanded to a list of Usernames or can even be set so anyone can use it. *although if you wanted anyone to be able to use it, a normal UI button that interacts would be more performant than this.*
 
 ## Tips and Tricks
