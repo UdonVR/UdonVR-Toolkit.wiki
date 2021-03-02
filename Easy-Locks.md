@@ -29,3 +29,12 @@ Easy locks is meant to be a user friendly script that allows you to toggle objec
 - `Default On` - This is what get's toggled when the lock is used. Default On should be used for objects that are on when you upload the world. These will turn OFF the first time the lock is used.
 
 ## Lock Bypass
+
+[planned for future free update]
+
+Lock bypass's purpose is for Private Room setups. If you need to be able to unlock a room from the outside when the lock is placed inside the room. This lock by default is only seen by the Room Master, but can be expanded to a list of Usernames or can even be set so anyone can use it. *although if you wanted anyone to be able to use it, a normal UI button that interacts would be more performant than this.*
+
+## Tips and Tricks
+
+### i want the button to be Single Use only
+You can add the button or passcode to its `Default On` list and it toll toggle off when used.
