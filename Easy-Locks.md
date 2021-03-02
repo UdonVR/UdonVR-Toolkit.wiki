@@ -12,7 +12,8 @@ Easy locks is meant to be a user friendly script that allows you to toggle objec
 
 `Is Master Only` - If 'is Master Only' is True then the lock can only be used by the room master. Use Username ignores this.
 
-`Use Usernames` - 'Use Usernames' has 3 settings, (0) Off, (1) MasterOnly Bypass and (2) Only Usernames. 
+`Use Usernames` - 'Use Usernames' has 3 settings, (0) Off, (1) MasterOnly Bypass and (2) Only Usernames.
+*(this will be a drop down menu in future releases)*
 - `Off` - This should be self explanatory. The script doesn't use Usernames at all.
 - `MasterOnly Bypass` - If your username matches one on the list, you can use the button regardless of if you're the Master or not.
 - `Only Usernames` - Your username **MUST** match one on the list to use the button. MasterOnly is completely ignored in this setting.
