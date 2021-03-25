@@ -2,7 +2,7 @@ Everything on the script has tooltips so if you ever forget what something does,
 
 ## Easy Locks
 
-Easy locks is meant to be a user friendly script that allows you to toggle objects on and off. Any objects that the lock toggles, it draws a line to in-editor **NOT** in game.
+Easy locks is meant to be a user friendly script that allows you to toggle objects on and off. Any objects that the lock toggles, gets a line drawn to it in-editor **NOT** in game.
 
 ![line draw example](https://github.com/VrcUdon/UdonVR-Toolkit/blob/main/.github/EasyLocks/Line%20Example.PNG?raw=true)
 
