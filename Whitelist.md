@@ -26,3 +26,5 @@ Please note, that if the player changes the name you will have to update your wo
 | `Players`             | Size (number), Element (text list) | A list of whitelisted players. Increase the `Size` parameter to add more fields, and set the player names in the `Element` fields. |
 | `Targets Default Off` | Size (number), Element (Game Object list) | The objects that are **only visible** to the whitelisted players. Players whos name is not in the Players list. |
 | `Targets Default On`  | Size (number), Element (Game Object list) | The objects that are **only visible** to the non-whitelisted players. Players whos name is not in the Players list. |
+
+This page was written by [@AnnikenYT](https://github.com/AnnikenYT)
