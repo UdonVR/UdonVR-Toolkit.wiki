@@ -36,4 +36,4 @@ Lock bypass's purpose is for Private Room setups. If you need to be able to unlo
 ## Tips and Tricks
 
 ### i want the button to be Single Use only
-You can add the button or passcode to its `Default On` list and it will toggle off when used.
+You can add the button or passcode to its own `Default On` list and it will toggle off when used.
