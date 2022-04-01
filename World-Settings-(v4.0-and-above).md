@@ -8,3 +8,5 @@ This window lets you change basically every setting for your world without needi
 * Description
 * Capacity
 * Tags
+
+![World Settings Preview](https://raw.githubusercontent.com/VrcUdon/UdonVR-Toolkit/main/.github/WorldSettingsPreview.png)
