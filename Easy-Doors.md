@@ -23,4 +23,4 @@ The latest release of the toolkit introduces a really simple way to create doors
     - `On Exit` means that the player will get teleported when they leave the **collider** [^1] (eg. they walked "through" the door).
 * Optional: Enable Lerp to remote. It means that other players will see the teleporting player "Move" to the Target Location instead of instantly teleporting there.
 
-[^1]: You will have to set the collider to `Is Trigger` for that to work. Note, that this will disable the actual collision of the collider, so your player may be able to walk through the door object.
+[^1]: You will have to set the collider to `Is Trigger` for `On Enter` and `On Exit` to work. Note, that this will disable the actual collision of the collider, so your player may be able to walk through the door object. In version `6.4+` this is now done for you.
